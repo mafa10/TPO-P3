@@ -14,9 +14,9 @@ public class Main {
         int x = 0, y = 0;
         
         //(0,1) o (3,2) tiene 0 soluciones
-/*
-        Backtracking back = new Backtracking(n);
 
+        Backtracking back = new Backtracking(n);
+/*
         // Backtrack para 1 solución
         long inicioBT = System.currentTimeMillis(); // para mostrar el tiempo de ejecución
         back.resolver(x, y);
@@ -33,7 +33,7 @@ public class Main {
 
         System.out.println("\nTiempo Backtracking (todas las soluciones): " + (finTodos - inicioTodos) + " ms");
 */
-
+/*
         // Uso de Técnica de Warnsdorff para cualq n
         Warnsdorff w = new Warnsdorff(n);
         
@@ -50,7 +50,7 @@ public class Main {
         }
 
         System.out.println("Tiempo Warnsdorff = " + (finW - inicioW) + " ms");
-
+*/
         // Programación Dinámica
 
         //Matrices para testear
